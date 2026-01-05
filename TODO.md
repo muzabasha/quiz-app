@@ -1,0 +1,5 @@
+- [x] Create index.html with quiz structure
+- [x] Create style.css for styling
+- [x] Create script.js with questions array, shuffle logic, quiz flow, score, dashboard
+- [x] Test the app locally
+- [x] Provide the link
